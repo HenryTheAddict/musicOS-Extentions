@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "extensions": [
+  {
+   "id": "library-stats",
+   "name": "Library Stats",
+   "version": "1.0.0",
+   "author": "musicOS",
+   "description": "How much music you have, and what most of it is.",
+   "icon": {
+    "name": "Library",
+    "color": "#e8467c"
+   },
+   "main": "main.js",
+   "permissions": [
+    "library"
+   ],
+   "panel": {
+    "width": 380,
+    "height": 520
+   },
+   "icon_image": null,
+   "files": [
+    {
+     "path": "main.js",
+     "sha256": "d8b9a0ee002dc2e89311593707ca34eae268643ad3907d96d0e597381992e3ef"
+    },
+    {
+     "path": "manifest.json",
+     "sha256": "be334a740bbe275be10b8088737945b7b51bd06401aa8943226319ed0608a4a5"
+    }
+   ]
+  },
+  {
+   "id": "mymemory-translator",
+   "name": "MyMemory Translator",
+   "version": "1.0.0",
+   "author": "musicOS",
+   "description": "Translates lyrics online with MyMemory. Works on Windows and Linux too. Free, with a daily limit.",
+   "icon": {
+    "name": "TranslateML",
+    "color": "#1f9d7a"
+   },
+   "main": "main.ts",
+   "hosts": [
+    "api.mymemory.translated.net"
+   ],
+   "translator": true,
+   "icon_image": null,
+   "files": [
+    {
+     "path": "main.ts",
+     "sha256": "d710a999b28e9998903e64372c8cfaaaba749aa11b0c171b5f408691a4a8cc10"
+    },
+    {
+     "path": "manifest.json",
+     "sha256": "4b612e9688aafb05668bc6ca06b250fef90bf36ebd581d21e93c6e86d71a4174"
+    }
+   ]
+  },
+  {
+   "id": "sleep-timer",
+   "name": "Sleep Timer",
+   "version": "1.0.0",
+   "author": "musicOS",
+   "description": "Pauses your music after a while, or when the song ends.",
+   "icon": "icon.svg",
+   "main": "main.ts",
+   "permissions": [
+    "playback",
+    "playback-control"
+   ],
+   "panel": {
+    "width": 320,
+    "height": 280
+   },
+   "background": true,
+   "icon_image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzJiMmY2YiIvPjxwYXRoIGQ9Ik04NCA4MmEzNCAzNCAwIDEgMS0zNC00NiAyNyAyNyAwIDAgMCAzNCA0NloiIGZpbGw9IiNmZmQ3NmEiLz48cGF0aCBkPSJNNzggMzBoMThMNzggNTJoMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4K",
+   "files": [
+    {
+     "path": "icon.svg",
+     "sha256": "aee8736f00ffbb074d66ed0d2f7a014bac787530b71012048ea0cacadc63a680"
+    },
+    {
+     "path": "main.ts",
+     "sha256": "df52f10ee1238692fdf61fdffa4ae431c5d2b553bb52bd7b662ea0a6714f5bc4"
+    },
+    {
+     "path": "manifest.json",
+     "sha256": "8232881d986299b92d72382dcf026f76620351cdce5af7909b398dbcbfcfc6dc"
+    }
+   ]
+  }
+ ]
+}

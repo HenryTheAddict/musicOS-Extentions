@@ -1,0 +1,11 @@
+{
+  "id": "my-extension",
+  "name": "My Extension",
+  "version": "1.0.0",
+  "author": "Your name",
+  "description": "Shows the playing song.",
+  "icon": "icon.svg",
+  "main": "main.ts",
+  "permissions": ["playback", "playback-control"],
+  "panel": { "width": 320, "height": 200 }
+}

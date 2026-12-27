@@ -1,0 +1,12 @@
+{
+  "id": "sleep-timer",
+  "name": "Sleep Timer",
+  "version": "1.0.0",
+  "author": "musicOS",
+  "description": "Pauses your music after a while, or when the song ends.",
+  "icon": "icon.svg",
+  "main": "main.ts",
+  "permissions": ["playback", "playback-control"],
+  "panel": { "width": 320, "height": 280 },
+  "background": true
+}

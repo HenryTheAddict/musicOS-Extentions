@@ -1,0 +1,11 @@
+{
+  "id": "library-stats",
+  "name": "Library Stats",
+  "version": "1.0.0",
+  "author": "musicOS",
+  "description": "How much music you have, and what most of it is.",
+  "icon": { "name": "Library", "color": "#e8467c" },
+  "main": "main.js",
+  "permissions": ["library"],
+  "panel": { "width": 380, "height": 520 }
+}

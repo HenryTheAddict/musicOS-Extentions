@@ -1,0 +1,11 @@
+{
+  "id": "mymemory-translator",
+  "name": "MyMemory Translator",
+  "version": "1.0.0",
+  "author": "musicOS",
+  "description": "Translates lyrics online with MyMemory. Works on Windows and Linux too. Free, with a daily limit.",
+  "icon": { "name": "TranslateML", "color": "#1f9d7a" },
+  "main": "main.ts",
+  "hosts": ["api.mymemory.translated.net"],
+  "translator": true
+}

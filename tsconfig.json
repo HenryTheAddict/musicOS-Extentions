@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", "module": "ESNext", "moduleDetection": "force", "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "strict": true, "noEmit": true, "allowJs": true, "checkJs": false, "types": [], "skipLibCheck": true
+  },
+  "include": ["musicos.d.ts", "extensions/**/*", "template/**/*"]
+}
