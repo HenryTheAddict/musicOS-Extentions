@@ -32,6 +32,39 @@
    ]
   },
   {
+   "id": "music-mods",
+   "name": "Music Mods",
+   "version": "1.0.0",
+   "author": "musicOS",
+   "description": "Mute the vocals, drums or bass for part of a song, or skip parts you don't like.",
+   "icon": "icon.svg",
+   "main": "main.ts",
+   "permissions": [
+    "playback",
+    "playback-control",
+    "song-edits"
+   ],
+   "panel": {
+    "width": 960,
+    "height": 640
+   },
+   "icon_image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZmlsbD0iIzFlMjQyZCIgZD0iTTAgMGg2NHY2NEgweiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI1Ij48cGF0aCBzdHJva2U9IiNlY2VmZjQiIGQ9Ik0xMSAyN3YxME0yMCAxOHYyOE0yOSAyNHYxNiIvPjxwYXRoIHN0cm9rZT0iIzVmNjg3NiIgZD0iTTM4IDMwdjQiLz48cGF0aCBzdHJva2U9IiNlY2VmZjQiIGQ9Ik00NyAyMHYyNE01NiAyOHY4Ii8+PC9nPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UwYTQ1OCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI0IDQiIGQ9Ik0zOCA5djE0TTM4IDQxdjE0Ii8+PC9zdmc+Cg==",
+   "files": [
+    {
+     "path": "icon.svg",
+     "sha256": "71e394ce7cf7b0d2e761e6cc0d11daf22a52b8bd8233222607ef9a7cb09cc8d2"
+    },
+    {
+     "path": "main.ts",
+     "sha256": "190c3ec3b702eadffa08e058090a8366e2c7e415f397c6d116cb0f7022cb2cf8"
+    },
+    {
+     "path": "manifest.json",
+     "sha256": "b19e4d711f768553de8523b35f0f35a8b567b16e1a8cb7e6240dbe5ed99356e1"
+    }
+   ]
+  },
+  {
    "id": "mymemory-translator",
    "name": "MyMemory Translator",
    "version": "1.0.0",
