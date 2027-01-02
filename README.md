@@ -31,7 +31,7 @@ document.querySelector('button')!.onclick = () => musicos.playback.next();
 | `icon` | **Required.** An image in your folder (`"icon.png"`, square, under 128 KB), or an app icon on a color: `{"name": "Song", "color": "#e8467c"}`. |
 | `main` | Your code. `main.js` if you leave it out. |
 | `panel` | `true`, or a size: `{"width": 360, "height": 480}`. |
-| `permissions` | Any of `playback`, `playback-control`, `library`, `lyrics`. |
+| `permissions` | Any of `playback`, `playback-control`, `library`, `lyrics`, `song-edits` (mute stems and skip parts of songs). |
 | `hosts` | Websites you contact, like `["api.example.com"]`. Everything else is blocked. They must allow requests from web pages (CORS). |
 | `translator` | `true` if you translate lyrics with `musicos.translate(...)`. |
 | `background` | `true` to keep running when the panel is closed. |
@@ -53,7 +53,7 @@ Want your own look? Add CSS on top, or set `"theme": "none"`. The colors still w
 
 ## Rules of the sandbox
 
-Each extension runs on its own, away from the app and from other extensions. It can't open files, see where your songs are stored, show pop-ups or load code from the internet. Use `musicos.storage` to save things, since `localStorage` isn't available.
+Each extension runs on its own, away from the app and from other extensions. It can't open files on its own (only ones the person picks with `musicos.files`), see where your songs are stored, show pop-ups or load code from the internet. Use `musicos.storage` to save things, since `localStorage` isn't available.
 
 ## Get it in the marketplace
 

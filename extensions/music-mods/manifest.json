@@ -1,0 +1,11 @@
+{
+  "id": "music-mods",
+  "name": "Music Mods",
+  "version": "1.0.0",
+  "author": "musicOS",
+  "description": "Mute the vocals, drums or bass for part of a song, or skip parts you don't like.",
+  "icon": "icon.svg",
+  "main": "main.ts",
+  "permissions": ["playback", "playback-control", "song-edits"],
+  "panel": { "width": 960, "height": 640 }
+}

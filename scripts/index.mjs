@@ -5,7 +5,7 @@ import { readFileSync, readdirSync, statSync, writeFileSync, lstatSync } from 'n
 import { extname, join, relative } from 'node:path';
 
 const root = new URL('../extensions/', import.meta.url).pathname;
-const permissions = ['playback', 'playback-control', 'library', 'lyrics'];
+const permissions = ['playback', 'playback-control', 'library', 'lyrics', 'song-edits'];
 const types = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.svg': 'image/svg+xml' };
 const allowed = new Set([...Object.keys(types), '.js', '.ts', '.json', '.css', '.woff2', '.ttf', '.md', '.txt']);
 const known = new Set(['id', 'name', 'version', 'author', 'description', 'icon', 'main', 'permissions', 'hosts', 'panel', 'translator', 'background', 'theme']);
